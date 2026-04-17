@@ -1,0 +1,59 @@
+:host {
+  display: block;
+}
+
+.series-view {
+  max-width: 1040px;
+}
+
+.series-header {
+  background-color: #19a2b8;
+  color: #fff;
+}
+
+.series-header img {
+  object-fit: contain;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 0;
+}
+
+.detail-panel {
+  border-left: 1px solid #d7dce1;
+  background-color: #fbfcfe;
+}
+
+.name-link {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.name-link:hover {
+  text-decoration: underline;
+}
+
+.card-img-top {
+  max-height: 320px;
+  object-fit: cover;
+}
+
+.seasons-average {
+  font-size: 1.15rem;
+}
+
+@media (max-width: 992px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-panel {
+    border-left: 0;
+    border-top: 1px solid #d7dce1;
+  }
+}
